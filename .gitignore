@@ -1,0 +1,11 @@
+/data/
+/output/
+/work/
+__pycache__/
+*.py[cod]
+.venv/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+.ruff_cache/

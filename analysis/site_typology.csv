@@ -1,0 +1,31 @@
+site_key,site_label,region_world,space_type,space_class,classification_basis
+CN_001_中山广场,中山广场,China,built,civic_square,Named civic square (广场); hard-surfaced open plaza
+CN_002_大东广场,大东广场,China,built,civic_square,Named civic square (广场); hard-surfaced open plaza
+CN_003_奥林匹克,奥林匹克,China,built,civic_square,Olympic sports-centre open plaza; predominantly hard-surfaced
+CN_004_中山公园,中山公园,China,green,park,Named urban park (公园); vegetated recreational space
+CN_005_劝工园,劝工园,China,green,park,Named garden (园); vegetated recreational space
+CN_006_邻里公园,邻里公园,China,green,park,Named neighbourhood park (公园)
+CN_007_长白岛森林公园,长白岛森林公园,China,green,park,Named forest park (森林公园); strongly vegetated
+CN_009_劳动公园,劳动公园,China,green,park,Named urban park (公园)
+CN_010_罗士圈生态公园,罗士圈生态公园,China,green,park,Named ecological park (生态公园)
+CN_011_方塔园,方塔园,China,green,park,Named garden (园) with pagoda; functions as a vegetated garden
+CN_012_南湖公园,南湖公园,China,green,park,Named lakeside park (公园)
+CN_013_北陵公园,北陵公园,China,green,park,Large heritage tomb park (公园); functions as major urban green space
+EU_021_CamdenTown,CamdenTown,Europe,built,transport_street,Busy urban street/transport-adjacent setting
+EU_022_CarloV,CarloV,Europe,built,heritage_civic,Palace of Charles V; hard-surfaced heritage courtyard/plaza
+EU_023_EustonTap,EustonTap,Europe,built,transport_street,Roadside setting adjacent to Euston station
+EU_024_MarchmontGarden,MarchmontGarden,Europe,green,park,Planted garden
+EU_025_PancrasLock,PancrasLock,Europe,built,transport_waterside,Canal-lock infrastructure setting at King's Cross
+EU_026_RegentsParkFields,RegentsParkFields,Europe,green,park,Open parkland within Regent's Park
+EU_027_RegentsParkJapan,RegentsParkJapan,Europe,green,park,Japanese garden within Regent's Park
+EU_028_RussellSq,RussellSq,Europe,green,park,Planted garden square with trees and lawn; functions as urban green space
+EU_029_StPaulsCross,StPaulsCross,Europe,built,heritage_civic,Hard-surfaced heritage civic space by St Paul's Cathedral
+EU_030_StPaulsRow,StPaulsRow,Europe,built,heritage_civic,Hard-surfaced heritage civic space by St Paul's Cathedral
+EU_031_TateModern,TateModern,Europe,built,civic_cultural,Hard-surfaced riverside cultural plaza outside Tate Modern
+EU_032_TorringtonSq,TorringtonSq,Europe,built,civic_square,Predominantly paved pedestrian civic square
+EU_033_CampoPrincipe,CampoPrincipe,Europe,built,civic_square,Hard-surfaced civic plaza in Granada
+EU_034_MiradorSanNicolas,MiradorSanNicolas,Europe,built,heritage_civic,Hard-surfaced heritage viewpoint plaza in Granada
+EU_035_PlazaBibRambla,PlazaBibRambla,Europe,built,civic_square,Hard-surfaced civic plaza in Granada
+EU_036_MonumentoGaribaldi,MonumentoGaribaldi,Europe,built,heritage_civic,Hard-surfaced civic space around the Garibaldi monument
+EU_037_SanMarco,SanMarco,Europe,built,heritage_civic,Piazza San Marco; hard-surfaced heritage civic plaza
+EU_038_Noorderplantsoen,Noorderplantsoen,Europe,green,park,Urban park in Groningen
